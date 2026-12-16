@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Antilopay — новогоднее оформление</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap"
+    />
+    <style>
+      body {
+        margin: 0;
+        font-family: Montserrat, sans-serif;
+        background: #0e1626;
+        color: #f3f7ff;
+      }
+      main {
+        max-width: 1240px;
+        margin: 0 auto;
+        padding: 40px 24px 80px;
+      }
+      h1 {
+        font-size: 32px;
+        line-height: 40px;
+        font-weight: 600;
+        margin: 0 0 8px;
+      }
+      p {
+        margin: 0;
+        color: #b3c2dd;
+        font-size: 14px;
+        line-height: 20px;
+        max-width: 720px;
+      }
+      h2 {
+        font-size: 18px;
+        line-height: 24px;
+        font-weight: 600;
+        margin: 40px 0 16px;
+      }
+      .g {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+        gap: 20px;
+      }
+      .c {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+        color: inherit;
+        text-decoration: none;
+      }
+      .t {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        aspect-ratio: 16/10;
+        border-radius: 12px;
+        overflow: hidden;
+        background: #16233c;
+        border: 1px solid #2c3340;
+        margin-bottom: 6px;
+      }
+      .t img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: top;
+      }
+      .m .t img {
+        width: auto;
+        height: 100%;
+        object-fit: contain;
+      }
+      .c:hover .t {
+        border-color: #376fff;
+      }
+      b {
+        font-size: 14px;
+        font-weight: 600;
+      }
+      i {
+        font-style: normal;
+        font-size: 12px;
+        color: #b3c2dd;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <img
+        src="assets/logo-on-dark.svg"
+        alt="Antilopay"
+        width="200"
+        height="60"
+      />
+      <p>
+        Макеты экранов входа, регистрации, оплаты и кабинета. На каждом экране
+        справа сверху две кнопки: снежинка включает и выключает новогодний
+        режим, вторая переключает светлую и тёмную тему.
+      </p>
+      <h2>Рисованный</h2>
+      <div class="g">
+        <a class="c" href="Painted.html"
+          ><span class="t"
+            ><img loading="lazy" src="thumbs/Painted.jpg" alt="" /></span
+          ><b>Вход</b><i>компьютер</i></a
+        ><a class="c m" href="MobilePainted.html"
+          ><span class="t"
+            ><img loading="lazy" src="thumbs/MobilePainted.jpg" alt="" /></span
+          ><b>Вход</b><i>телефон</i></a
+        ><a class="c" href="PaintedRegister.html"
+          ><span class="t"
+            ><img
+              loading="lazy"
+              src="thumbs/PaintedRegister.jpg"
+              alt="" /></span
+          ><b>Регистрация</b><i>компьютер</i></a
+        ><a class="c m" href="MobilePaintedRegister.html"
+          ><span class="t"
+            ><img
+              loading="lazy"
+              src="thumbs/MobilePaintedRegister.jpg"
+              alt="" /></span
+          ><b>Регистрация</b><i>телефон</i></a
+        ><a class="c" href="PaintedRegisterStep1.html"
+          ><span class="t"
+            ><img
+              loading="lazy"
+              src="thumbs/PaintedRegisterStep1.jpg"
+              alt="" /></span
+          ><b>Регистрация, шаг 1</b><i>компьютер</i></a
+        ><a class="c m" href="MobilePaintedRegisterStep1.html"
+          ><span class="t"
+            ><img
+              loading="lazy"
+              src="thumbs/MobilePaintedRegisterStep1.jpg"
+              alt="" /></span
+          ><b>Регистрация, шаг 1</b><i>телефон</i></a
+        ><a class="c" href="PaintedCabinet.html"
+          ><span class="t"
+            ><img loading="lazy" src="thumbs/PaintedCabinet.jpg" alt="" /></span
+          ><b>Кабинет, панель управления</b><i>компьютер</i></a
+        ><a class="c" href="PaintedCabinetProject.html"
+          ><span class="t"
+            ><img
+              loading="lazy"
+              src="thumbs/PaintedCabinetProject.jpg"
+              alt="" /></span
+          ><b>Кабинет, проект</b><i>компьютер</i></a
+        ><a class="c" href="PaintedCabinetSettings.html"
+          ><span class="t"
+            ><img
+              loading="lazy"
+              src="thumbs/PaintedCabinetSettings.jpg"
+              alt="" /></span
+          ><b>Кабинет, настройки</b><i>компьютер</i></a
+        ><a class="c" href="PaintedPay.html"
+          ><span class="t"
+            ><img loading="lazy" src="thumbs/PaintedPay.jpg" alt="" /></span
+          ><b>Оплата</b><i>компьютер</i></a
+        ><a class="c m" href="MobilePaintedPay.html"
+          ><span class="t"
+            ><img
+              loading="lazy"
+              src="thumbs/MobilePaintedPay.jpg"
+              alt="" /></span
+          ><b>Оплата</b><i>телефон</i></a
+        >
+      </div>
+      <h2>Зимний</h2>
+      <div class="g">
+        <a class="c" href="Main.html"
+          ><span class="t"
+            ><img loading="lazy" src="thumbs/Main.jpg" alt="" /></span
+          ><b>Вход</b><i>компьютер</i></a
+        ><a class="c m" href="MobileDark.html"
+          ><span class="t"
+            ><img loading="lazy" src="thumbs/MobileDark.jpg" alt="" /></span
+          ><b>Вход</b><i>телефон</i></a
+        ><a class="c" href="Tablet.html"
+          ><span class="t"
+            ><img loading="lazy" src="thumbs/Tablet.jpg" alt="" /></span
+          ><b>Вход</b><i>планшет</i></a
+        ><a class="c" href="Register.html"
+          ><span class="t"
+            ><img loading="lazy" src="thumbs/Register.jpg" alt="" /></span
+          ><b>Регистрация</b><i>компьютер</i></a
+        ><a class="c m" href="MobileRegister.html"
+          ><span class="t"
+            ><img loading="lazy" src="thumbs/MobileRegister.jpg" alt="" /></span
+          ><b>Регистрация</b><i>телефон</i></a
+        ><a class="c" href="TabletRegister.html"
+          ><span class="t"
+            ><img loading="lazy" src="thumbs/TabletRegister.jpg" alt="" /></span
+          ><b>Регистрация</b><i>планшет</i></a
+        ><a class="c" href="RegisterStep1.html"
+          ><span class="t"
+            ><img loading="lazy" src="thumbs/RegisterStep1.jpg" alt="" /></span
+          ><b>Регистрация, шаг 1</b><i>компьютер</i></a
+        ><a class="c m" href="MobileRegisterStep1.html"
+          ><span class="t"
+            ><img
+              loading="lazy"
+              src="thumbs/MobileRegisterStep1.jpg"
+              alt="" /></span
+          ><b>Регистрация, шаг 1</b><i>телефон</i></a
+        ><a class="c" href="TabletRegisterStep1.html"
+          ><span class="t"
+            ><img
+              loading="lazy"
+              src="thumbs/TabletRegisterStep1.jpg"
+              alt="" /></span
+          ><b>Регистрация, шаг 1</b><i>планшет</i></a
+        ><a class="c" href="Cabinet.html"
+          ><span class="t"
+            ><img loading="lazy" src="thumbs/Cabinet.jpg" alt="" /></span
+          ><b>Кабинет, панель управления</b><i>компьютер</i></a
+        ><a class="c" href="CabinetProject.html"
+          ><span class="t"
+            ><img loading="lazy" src="thumbs/CabinetProject.jpg" alt="" /></span
+          ><b>Кабинет, проект</b><i>компьютер</i></a
+        ><a class="c" href="CabinetSettings.html"
+          ><span class="t"
+            ><img
+              loading="lazy"
+              src="thumbs/CabinetSettings.jpg"
+              alt="" /></span
+          ><b>Кабинет, настройки</b><i>компьютер</i></a
+        ><a class="c" href="Pay.html"
+          ><span class="t"
+            ><img loading="lazy" src="thumbs/Pay.jpg" alt="" /></span
+          ><b>Оплата</b><i>компьютер</i></a
+        ><a class="c m" href="MobilePay.html"
+          ><span class="t"
+            ><img loading="lazy" src="thumbs/MobilePay.jpg" alt="" /></span
+          ><b>Оплата</b><i>телефон</i></a
+        >
+      </div>
+      <h2>Закат</h2>
+      <div class="g">
+        <a class="c" href="GTA.html"
+          ><span class="t"
+            ><img loading="lazy" src="thumbs/GTA.jpg" alt="" /></span
+          ><b>Вход</b><i>компьютер</i></a
+        ><a class="c m" href="MobileGTA.html"
+          ><span class="t"
+            ><img loading="lazy" src="thumbs/MobileGTA.jpg" alt="" /></span
+          ><b>Вход</b><i>телефон</i></a
+        >
+      </div>
+      <h2>Сказочный замок</h2>
+      <div class="g">
+        <a class="c" href="Fairy.html"
+          ><span class="t"
+            ><img loading="lazy" src="thumbs/Fairy.jpg" alt="" /></span
+          ><b>Вход</b><i>компьютер</i></a
+        ><a class="c m" href="MobileFairy.html"
+          ><span class="t"
+            ><img loading="lazy" src="thumbs/MobileFairy.jpg" alt="" /></span
+          ><b>Вход</b><i>телефон</i></a
+        >
+      </div>
+    </main>
+  </body>
+</html>
